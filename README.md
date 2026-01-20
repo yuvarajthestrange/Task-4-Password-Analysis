@@ -1,4 +1,3 @@
-```markdown
 # 🔐 Password Security Audit & Authentication Analysis
 
 **Intern Name:** Yuvaraj
